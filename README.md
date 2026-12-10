@@ -8,6 +8,8 @@ A one-file houseplant journal for your phone or computer. Try it at
 - **Plants:** photo timeline, care log (watering, feeding, repotting, pests, new leaves), and a "Moved on" list.
 - **Care guide:** 70 varieties, 25 of them Monstera, plus Alocasia, Philodendron, succulents and more. Editable.
 
+Step-by-step help with pictures: https://redoxkiln.github.io/home-apps/
+
 Your data stays in your browser on that device. Nothing is sent anywhere, and the page loads nothing from
 other sites. Browser cleanup can erase it, so use **Backup and import → Save backup file** now and then.
 
